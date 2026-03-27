@@ -36,8 +36,8 @@ input.onButtonPressed(Button.B, function () {
 // shaking
 input.onGesture(Gesture.Shake, function () {
     if (randomNumber1 < randomNumber2) {
-        basic.showString("" + randomNumber1 + " < " + randomNumber2)
+        basic.showString(randomNumber1.toString() + '<' + randomNumber2.toString())
     } else {
-        basic.showString("" + randomNumber1 + " > " + randomNumber2)
+        basic.showString(randomNumber1.toString() + '>' + randomNumber2.toString())
     }
 })
